@@ -31,13 +31,31 @@ La commande suivante permet de renter dans le container en mode invite de comman
 
 Nous avons décidés de configurer le DNS en ligne de commande et non avec l'interface Web.
 
-En premier on edite le fichier named.conf.local pour y ajouter une zone et faire de BIND9 un serveur maître : 
+> ### Il faut modifier 3 fichiers principaux : 
+> * named.conf.local
+> * named.conf.options
+> * db.wt5.ephec-ti.be
+
+1. On édite le fichier named.conf.local pour y ajouter une zone et faire de BIND9 un serveur maître : 
 
     zone "wt5.ephec-ti.be"{ 
      type master; 
      file "/etc/bind/zones/db.wt5.ephec-ti.be"; 
     }; 
 
+2. On édite le fichier named.conf.options. On y ajoute l'adresse DNS de google pour avoir un forwarder pour l'accès à internet : 
+
+    forwarders {
+            8.8.4.4;
+         };
+
+On y ajoute aussi l'option listen-on, ce qui permet de définir l'adresse ip qui sera utilisé en tant que DNS interne à l'entreprise.
+
+    listen-on {any;};
+
+3. En dernier lieu on crée le fichier db.wt5.ephec-ti.be 
+
+ 
 
 
 
