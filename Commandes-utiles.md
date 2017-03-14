@@ -1,4 +1,4 @@
-# **** Page qui regroupe toutes les commandes utiles concerant docker et linux.
+# Page qui regroupe toutes les commandes utiles concerant docker et linux.
 
 #### Supprimer les containers exited
 
