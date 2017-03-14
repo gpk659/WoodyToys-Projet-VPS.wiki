@@ -18,9 +18,9 @@ On construit donc l'image de Bind disponibles sur Dockerhub.
 
 On lance ensuite la commande run afin de lancer le container. Dans les options de la commander run, il est nécéssaire d'ouvrir les ports nécessaires au fonctionnement de Bind, 53 tcp et udp, ainsi que le port 10000 pour la configuration via WebMin.
 
-    docker run --name bind -d --restart=always \
-     --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp \
-     --volume /srv/docker/bind:/data \
+    docker run --name bind -d --restart=always 
+     --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp 
+     --volume /srv/docker/bind:/data 
      sameersbn/bind:latest
 
 La commande suivante permet de renter dans le container en mode invite de commande
@@ -33,10 +33,10 @@ Nous avons décidés de configurer le DNS en ligne de commande et non avec l'int
 
 En premier on edite le fichier named.conf.local pour y ajouter une zone et faire de BIND9 un serveur maître : 
 
-    zone "wt5.ephec-ti.be"{ \
-     type master; \
-     file "/etc/bind/zones/db.wt5.ephec-ti.be"; \
-    }; \
+    zone "wt5.ephec-ti.be"{ 
+     type master; 
+     file "/etc/bind/zones/db.wt5.ephec-ti.be"; 
+    }; 
 
 
 
