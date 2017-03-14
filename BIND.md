@@ -29,9 +29,9 @@ La commande suivante permet de renter dans le container en mode invite de comman
 
 # Configuration
 
-Nous avons décidés de configurer le DNS en ligne de commande et non avec l'interface Web.
+_Nous avons décidés de configurer le DNS en ligne de commande et non avec l'interface Web._
 
-> ### Il faut modifier 3 fichiers principaux : 
+#### Il faut modifier 3 fichiers principaux : 
 > * named.conf.local
 > * named.conf.options
 > * db.wt5.ephec-ti.be
