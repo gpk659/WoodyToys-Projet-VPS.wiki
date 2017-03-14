@@ -55,7 +55,7 @@ Nous avons décidés de configurer le DNS en ligne de commande et non avec l'int
 
     listen-on {any;};
 
-### 3. En dernier lieu on crée le fichier db.wt5.ephec-ti.be 
+#### 3. En dernier lieu on crée le fichier db.wt5.ephec-ti.be 
 
  
 
