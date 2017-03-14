@@ -13,17 +13,17 @@ Ce dockerfile crée un container DNS Bind9 et met en place une interface web via
 
 On construit donc l'image de Bind disponibles sur Dockerhub. 
 
-> sudo docker pull sameersbn/bind >
+> sudo docker pull sameersbn/bind 
 
 On lance ensuite la commande run afin de lancer le container. Dans les options de la commander run, il est nécéssaire d'ouvrir les ports nécessaires au fonctionnement de Bind, 53 tcp et udp, ainsi que le port 10000 pour la configuration via WebMin.
 
-`docker run --name bind -d --restart=always \
-  --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp \
-  --volume /srv/docker/bind:/data \
-  sameersbn/bind:latest`
+> docker run --name bind -d --restart=always \
+>  --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp \
+>  --volume /srv/docker/bind:/data \
+>  sameersbn/bind:latest
 
 La commande suivante permet de renter dans le container en mode invite de commande
 
-`sudo docker exec -ti bind bash`
+> sudo docker exec -ti bind bash 
 
 
