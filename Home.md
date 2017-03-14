@@ -6,4 +6,17 @@ Woody Toys est un projet étudiant réalisé dans le cadre du cours d'administra
 
 Pour arriver à leur fin, les élèves ont pour consigne d'utiliser la plateforme Docker. La liberté est de mise puisque aucune technologie particulière n'est imposée dans les containers pour un résultat voulu.
 
-Cette documentation vise à recenser les divers moyens utilisés par le groupe 3, composé de Pyck Grégory, Gerault Blondeau, Noé Lambin.
+Cette documentation vise à recenser les divers moyens utilisés par le groupe 3, composé de Pyck Grégory, Gérault Blondeau, Noé Lambin.
+
+<br>
+<br>
+
+### Schéma logique 
+
+![Schéma logiquie](http://i.imgur.com/5euYRRl.png)
+<br>
+<br>
+### Schéma physique
+
+![Schéma physique](http://i.imgur.com/k3lktrE.png)
+
