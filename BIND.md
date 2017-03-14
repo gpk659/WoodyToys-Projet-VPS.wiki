@@ -36,7 +36,6 @@ _Nous avons décidés de configurer le DNS en ligne de commande et non avec l'in
 > * named.conf.options
 > * db.wt5.ephec-ti.be
 
-***
 
 #### 1. On édite le fichier named.conf.local pour y ajouter une zone et faire de BIND9 un serveur maître. 
 
