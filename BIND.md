@@ -24,7 +24,7 @@ On lance ensuite la commande run afin de lancer le container. Dans les options d
 
 La commande suivante permet de renter dans le container en mode invite de commande
 
-> sudo docker exec -ti bind bash 
+    sudo docker exec -ti bind bash 
 
 # Configuration
 
