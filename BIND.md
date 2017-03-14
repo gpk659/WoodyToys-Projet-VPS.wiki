@@ -32,10 +32,10 @@ Nous avons décidés de configurer le DNS en ligne de commande et non avec l'int
 
 En premier on edite le fichier named.conf.local pour y ajouter une zone et faire de BIND9 un serveur maître : 
 
-> zone "wt5.ephec-ti.be"{
->        type master;
->        file "/etc/bind/zones/db.wt5.ephec-ti.be";
-> };
+> zone "wt5.ephec-ti.be"{ \
+>        type master; \
+>        file "/etc/bind/zones/db.wt5.ephec-ti.be"; \
+> }; \
 
 
 
