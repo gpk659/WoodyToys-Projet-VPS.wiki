@@ -54,6 +54,25 @@ _Nous avons décidés de configurer le DNS en ligne de commande et non avec l'in
 
 #### 3. En dernier lieu on crée le fichier db.wt5.ephec-ti.be 
 
+    ;
+    ;BIND reverse data file for local loopback interface for wt5.ephec-ti.be
+    ;
+    $TTL    604800
+    @       IN      SOA     ns.wt5.ephec-ti.be.  root.wt5.ephec-ti.be. (
+                              1         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+    ;
+    wt5.ephec-ti.be.        IN      NS      ns.wt5.ephec-ti.be.
+    ns.wt5.ephec-ti.be.     IN      A       151.80.119.132
+    ns                      IN      A       151.80.119.132
+    mail                    IN      A       151.80.119.132
+    www                     IN      CNAME   wt5.ephec-ti.be.
+    b2b                     IN      CNAME   wt5.ephec-ti.be.
+    intranet                IN      CNAME   wt5.ephec-ti.be.
+
  
 
 
