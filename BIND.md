@@ -47,9 +47,7 @@ Nous avons décidés de configurer le DNS en ligne de commande et non avec l'int
 
 #### 2. On édite le fichier named.conf.options. On y ajoute l'adresse DNS de google pour avoir un forwarder pour l'accès à internet.
 
-    forwarders {
-            8.8.4.4;
-         };
+    forwarders { 8.8.4.4; };
 
 > On y ajoute aussi l'option listen-on, ce qui permet de définir l'adresse ip qui sera utilisé en tant que DNS interne à l'entreprise.
 
