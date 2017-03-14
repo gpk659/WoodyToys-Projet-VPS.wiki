@@ -7,13 +7,14 @@ Ce guide est permet la configuration et la maintenance d'un serveur DNS BIND9 da
 
 # Installation
 
-Pour ce projet, nous avons choisi l'image suivante :  [sameersbn/bind/](https://hub.docker.com/r/sameersbn/bind/)
+Pour ce projet, nous avons choisi l'image suivante :  
+> [sameersbn/bind/](https://hub.docker.com/r/sameersbn/bind/)
 
 Ce dockerfile crée un container DNS Bind9 et met en place une interface web via WebMin facilitant sa configuration.
 
 On construit donc l'image de Bind disponibles sur Dockerhub. 
 
-> sudo docker pull sameersbn/bind 
+    sudo docker pull sameersbn/bind 
 
 On lance ensuite la commande run afin de lancer le container. Dans les options de la commander run, il est nécéssaire d'ouvrir les ports nécessaires au fonctionnement de Bind, 53 tcp et udp, ainsi que le port 10000 pour la configuration via WebMin.
 
