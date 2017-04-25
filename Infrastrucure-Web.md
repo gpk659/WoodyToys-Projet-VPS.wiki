@@ -14,7 +14,7 @@ Nous avons décidé de travailler avec NGINX pour le web.
 
 On lance notre image docker avec cette commande ci-dessous. On ajoute comme paramètre le port 80 et 443 pour le web. On crée un volume pour avoir un lien entre l'image docker et notre dossier personnel : 
 
-     docker run --name nginx -p 80:80 -p 443:443 -v /home/web:/usr/share/nginx/html -d nginx
+     docker run --name nginx -p 80:80 -p 443:443  -v /home/gregEphec/siteWeb:/usr/share/nginx/html:rw -d nginx
 
 Ensuite on entre dans l'image docker avec la commande suivante : 
 
