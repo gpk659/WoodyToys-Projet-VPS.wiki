@@ -21,6 +21,13 @@ Ensuite on entre dans l'image docker avec la commande suivante :
     docker exec -ti nginx bash
 
 
+Si il y a eu des modifications il ne faut pas oublier de recharger la configuration en redémarrant NGINX.
+
+    # Pour tester la configuration
+    sudo nginx -t
+    # Pour recharger la configuration
+    sudo service nginx restart
+
 
 
 
