@@ -12,3 +12,6 @@
 
     docker rm 'id'
 
+### Entrer dans une image 
+
+    docker exec -ti 'nom_image' bash
