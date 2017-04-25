@@ -16,6 +16,11 @@ On lance notre image docker avec cette commande ci-dessous. On ajoute comme para
 
      docker run --name nginx -p 80:80 -p 443:443 -v /home/web:/usr/share/nginx/html -d nginx
 
+Ensuite on entre dans l'image docker avec la commande suivante : 
+
+    docker exec -ti nginx bash
+
+
 
 
 
