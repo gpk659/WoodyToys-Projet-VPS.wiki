@@ -2,9 +2,9 @@
 
 Le serveur apache gère 3 sites internet : 
 
-+ Un [site](https://www.wt5.ephec-ti.be) qui présente l'entreprise. 
-+ Un [site b2b](https://b2b.wt5.ephec-ti.be) pour la consultation et la vente des produits.
-+ Un [intranet](https://intranet.wt5.ephec-ti.be) qui n'est accessible qu'aux employés de l'entreprise.
++ Un [site](http://www.wt5.ephec-ti.be) qui présente l'entreprise. 
++ Un [site b2b](http://b2b.wt5.ephec-ti.be) pour la consultation et la vente des produits.
++ Un [intranet](http://intranet.wt5.ephec-ti.be) qui n'est accessible qu'aux employés de l'entreprise.
 
 # Installation du serveur web
 
