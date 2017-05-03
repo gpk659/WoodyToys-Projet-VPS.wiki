@@ -37,6 +37,18 @@ On y ajoute ce qu'il nous faut pour nos 3 sites. Voici un exemple :
     
     }
 
+Nous avons choisi de créer notre propre page d'erreur 404 : 
+
+    error_page  404              /custom_404.html;
+    location = /custom_404.html {
+        root usr/share/nginx/html;
+        internal;
+    }
+
+Ainsi qu'une redirection quand nous essayons d’accéder au site via son adresse ip : 
+
+    server_name  localhost;
+    rewrite ^ http://www.wt5.ephec-ti.be? permanent;
 
 
 Si il y a eu des modifications il ne faut pas oublier de recharger la configuration en redémarrant NGINX.
