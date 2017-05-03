@@ -20,6 +20,24 @@ Ensuite on entre dans l'image docker avec la commande suivante :
 
     docker exec -ti nginx bash
 
+On édite le fichier default.conf qui se trouve dans le dossier /etc/nginx/conf
+On y ajoute ce qu'il nous faut pour nos 3 sites. Voici un exemple : 
+
+    server {
+            listen 80;
+    
+            root /usr/share/nginx/html/www;
+            index index.html index.htm;
+    
+            server_name www.wt5.ephec-ti.be;
+    
+            location / {
+                    try_files $uri $uri/ =404;
+            }
+    
+    }
+
+
 
 Si il y a eu des modifications il ne faut pas oublier de recharger la configuration en redémarrant NGINX.
 
