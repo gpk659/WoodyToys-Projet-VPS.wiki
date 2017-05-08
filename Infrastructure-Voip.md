@@ -2,6 +2,6 @@ Pour l'installation d'un service VoIP, nous nous sommes tournés vers Asterisk.
 
     docker pull jmar71n/freepbx
 
-Lancement de l'image : 
+Je récupère l'image docker et je la lance avec cette commande. J'ouvre aussi le port 80 pour pouvoir accéder à l'interface web (FreePBX) : 
 
-    docker run --net=host -d -t jmar71n/freepbx
+    docker run --name freePBX -d -p 5060-5061:5060-5061 -p 8080:80/tcp -t jmar71n/freepbx
