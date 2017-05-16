@@ -16,12 +16,10 @@ On construit donc l'image de Bind disponibles sur Dockerhub.
 
     sudo docker pull sameersbn/bind 
 
-On lance ensuite la commande run afin de lancer le container. Dans les options de la commander run, il est nécéssaire d'ouvrir les ports nécessaires au fonctionnement de Bind, 53 tcp et udp, ainsi que le port 10000 pour la configuration via WebMin.
+On lance ensuite la commande run afin de lancer le container. Dans les options de la commander run, il est nécéssaire d'ouvrir les ports nécessaires au fonctionnement de Bind, 53 tcp et udp, ainsi que le port 10000 pour la configuration via WebMin. Il est d'autant plus facile de créer un volume pour modifier les fichiers en interne. Ce qui évite à chaque fois de rentrer de le container docker. Ici on prend tout le fichier data et on le met dans le dossier personnel /home/noe/bind.
 
-    docker run --name bind -d --restart=always 
-     --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp 
-     --volume /srv/docker/bind:/data 
-     sameersbn/bind:latest
+     docker run --name bind -d --restart=always --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp 
+     -v /home/noe/bind/:/data sameersbn/bind:latest
 
 La commande suivante permet de renter dans le container en mode invite de commande
 
