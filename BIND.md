@@ -34,14 +34,14 @@ _Nous avons décidés de configurer le DNS en ligne de commande et non avec l'in
 #### Il faut modifier 3 fichiers principaux : 
 > * named.conf.local
 > * named.conf.options
-> * db.wt5.ephec-ti.be
+> * wt5.ephec-ti.be.hosts
 
 
 #### 1. On édite le fichier named.conf.local pour y ajouter une zone et faire de BIND9 un serveur maître. 
 
     zone "wt5.ephec-ti.be"{ 
      type master; 
-     file "/etc/bind/zones/db.wt5.ephec-ti.be"; 
+     file "/var/lib/bind/wt5.ephec-ti.be.hosts"; 
     }; 
 
 #### 2. On édite le fichier named.conf.options. On y ajoute l'adresse DNS de google pour avoir un forwarder pour l'accès à internet.
@@ -52,26 +52,20 @@ _Nous avons décidés de configurer le DNS en ligne de commande et non avec l'in
 
     listen-on {any;};
 
-#### 3. En dernier lieu on crée le fichier db.wt5.ephec-ti.be 
+#### 3. En dernier lieu on crée le fichier wt5.ephec-ti.be.hosts dans /var/lib/bind/ qui ressemble à ceci (à adapter à votre configuration)
 
-    ;
-    ;BIND reverse data file for local loopback interface for wt5.ephec-ti.be
-    ;
-    $TTL    604800
-    @       IN      SOA     ns.wt5.ephec-ti.be.  root.wt5.ephec-ti.be. (
-                              1         ; Serial
-                         604800         ; Refresh
-                          86400         ; Retry
-                        2419200         ; Expire
-                         604800 )       ; Negative Cache TTL
-    ;
-    wt5.ephec-ti.be.        IN      NS      ns.wt5.ephec-ti.be.
-    ns.wt5.ephec-ti.be.     IN      A       151.80.119.132
-    ns                      IN      A       151.80.119.132
-    mail                    IN      A       151.80.119.132
-    www                     IN      CNAME   wt5.ephec-ti.be.
-    b2b                     IN      CNAME   wt5.ephec-ti.be.
-    intranet                IN      CNAME   wt5.ephec-ti.be.
+     ;
+     ; BIND reverse data file for broadcast zone
+     ;
+     $TTL	604800
+     @  	IN	SOA	localhost. root.localhost. (
+			      1		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			 604800 )	; Negative Cache TTL
+     ;
+     @  	IN	NS	localhost.
 
  
 
