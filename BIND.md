@@ -32,7 +32,7 @@ _Nous avons décidés de configurer le DNS en ligne de commande et non avec l'in
 #### Il faut modifier 3 fichiers principaux : 
 > * named.conf.local
 > * named.conf.options
-> * wt5.ephec-ti.be.hosts
+> * db.wt5.ephec-ti.be
 
 
 #### 1. On édite le fichier named.conf.local pour y ajouter une zone et faire de BIND9 un serveur maître. 
@@ -50,7 +50,7 @@ _Nous avons décidés de configurer le DNS en ligne de commande et non avec l'in
 
     listen-on {any;};
 
-#### 3. En dernier lieu on crée le fichier wt5.ephec-ti.be.hosts dans /var/lib/bind/ qui ressemble à ceci (à adapter à votre configuration)
+#### 3. En dernier lieu on crée le fichier db.wt5.ephec-ti.be.hosts qui ressemble à ceci (à adapter à votre configuration)
 
      ;
      ; BIND reverse data file for broadcast zone
