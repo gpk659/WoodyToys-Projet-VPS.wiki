@@ -62,7 +62,12 @@ Si il y a eu des modifications il ne faut pas oublier de recharger la configurat
 
 Mise en place du protocole HTTPS pour sécuriser nos pages : 
 
- * Installation de letsencrypt pour obtenir des certificats :    sudo apt-get install letsencrypt
+ * >Installation de letsencrypt pour obtenir des certificats : `sudo apt-get install letsencrypt`
+ * Monter un volume qui contiendra les certificats pour nginx : `-v /etc/letsencrypt:/etc/letsencrypt`
+ * Stopper le container nginx : `docker stop moncontainernginx`
+ * Récupérer les certificats avec le serveur dédié de letsencrypt :
+  `sudo letsencrypt certonly --standalone --email mail@mail.com -d www.wt4.ephec-ti.be -d b2b.wt4.ephec-ti.be -d intranet.wt4.ephec-ti.be`
+ * Compléter la config nginx
  
 
 
