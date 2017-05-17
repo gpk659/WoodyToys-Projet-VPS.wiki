@@ -62,6 +62,8 @@ Si il y a eu des modifications il ne faut pas oublier de recharger la configurat
 
 Mise en place du protocole HTTPS pour sécuriser nos pages : 
 
+- Nous avons utilisé [Letsencrypt](https://letsencrypt.org/) pour utiliser des certificats gratuits
+
  * Installation de letsencrypt pour obtenir des certificats : `sudo apt-get install letsencrypt`
  * Monter un volume qui contiendra les certificats pour nginx : `-v /etc/letsencrypt:/etc/letsencrypt`
  * Stopper le container nginx : `docker stop moncontainernginx`
