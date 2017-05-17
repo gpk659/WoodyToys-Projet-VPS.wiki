@@ -62,6 +62,8 @@ Ainsi qu'une redirection quand nous essayons d’accéder au site via son adress
 
 ### Mise en place du protocole HTTPS pour sécuriser nos pages : 
 
+***
+
 - Nous avons utilisé [Letsencrypt](https://letsencrypt.org/) pour utiliser des certificats gratuits
 
  * Installation de letsencrypt pour obtenir des certificats : `sudo apt-get install letsencrypt`
