@@ -51,7 +51,7 @@ Ainsi qu'une redirection quand nous essayons d’accéder au site via son adress
     rewrite ^ http://www.wt5.ephec-ti.be? permanent;
 
 
-Si il y a eu des modifications il ne faut pas oublier des les appliquer.
+### Si il y a eu des modifications il ne faut pas oublier des les appliquer.
 
 - Pour tester la configuration
 > sudo nginx -t
@@ -60,7 +60,7 @@ Si il y a eu des modifications il ne faut pas oublier des les appliquer.
 
 
 
-Mise en place du protocole HTTPS pour sécuriser nos pages : 
+### Mise en place du protocole HTTPS pour sécuriser nos pages : 
 
 - Nous avons utilisé [Letsencrypt](https://letsencrypt.org/) pour utiliser des certificats gratuits
 
