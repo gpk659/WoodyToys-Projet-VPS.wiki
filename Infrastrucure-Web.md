@@ -53,10 +53,10 @@ Ainsi qu'une redirection quand nous essayons d’accéder au site via son adress
 
 Si il y a eu des modifications il ne faut pas oublier de recharger la configuration en redémarrant NGINX.
 
-    - Pour tester la configuration
-    > sudo nginx -t
-    - Pour recharger la configuration
-    > /etc/init.d/nginx reload
+- Pour tester la configuration
+> sudo nginx -t
+- Pour recharger la configuration
+> /etc/init.d/nginx reload
 
 
 
