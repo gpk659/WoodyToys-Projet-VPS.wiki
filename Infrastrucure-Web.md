@@ -51,7 +51,7 @@ Ainsi qu'une redirection quand nous essayons d’accéder au site via son adress
     rewrite ^ http://www.wt5.ephec-ti.be? permanent;
 
 
-Si il y a eu des modifications il ne faut pas oublier de recharger la configuration en redémarrant NGINX.
+Si il y a eu des modifications il ne faut pas oublier des les appliquer.
 
 - Pour tester la configuration
 > sudo nginx -t
