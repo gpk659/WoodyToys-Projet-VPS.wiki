@@ -8,9 +8,7 @@ Nous avons travaillé avec l'image suivante :
 
 > Github [hardware/mailserver](https://github.com/hardware/mailserver)
 
-:bulb:
-
-L'image de hardware/mailserver tourne avec d'autres images pour permettre un service complet :
+### :bulb: L'image de hardware/mailserver tourne avec d'autres images pour permettre un service complet :
 
 postfixadmin : pour avoir une administration simplifiée via une interface web.
 rainloop : interface web pour consulter ses mails.
