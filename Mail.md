@@ -8,7 +8,7 @@ Nous avons travaillé avec l'image suivante :
 
 > Github [hardware/mailserver](https://github.com/hardware/mailserver)
 
-** Info
+:bulb:
 
 L'image de hardware/mailserver tourne avec d'autres images pour permettre un service complet :
 
