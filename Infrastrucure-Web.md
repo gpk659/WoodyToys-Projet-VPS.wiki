@@ -72,5 +72,6 @@ Ainsi qu'une redirection quand nous essayons d’accéder au site via son adress
  * Récupérer les certificats avec le serveur dédié de letsencrypt : `sudo letsencrypt certonly --standalone --email mail@mail.com -d www.wt4.ephec-ti.be -d b2b.wt4.ephec-ti.be -d intranet.wt4.ephec-ti.be`
  * Compléter la config nginx
  
+### Base de donnée
 
 
