@@ -30,11 +30,14 @@ Pour cela il suffit de suivre les instructions affichée à l'écran.
 
 ### 3. Créer des utilisateurs (panel utilisateur)
 
-Nous avons ici créer deux type d'utilisateur les administrateur (admin) et les utilisateurs "classique" (users). Ils n'ont bien entendu pas les même permissions et capacités.
+Nous avons ici créer deux types d'utilisateurs : 
+* les administrateur (admin) 
+* et les utilisateurs "classique" (users). 
+Ils n'ont bien entendu pas les mêmes permissions et capacités.
 
 ### 4. Gérer le partage des fichiers en fonction des droits de chaque utilisateurs (ou de chaque groupe)
 
-Pour ce projet nous avons décidé de laisser tous les droits aux users sauf celui de supprimer des dossier et/ou fichiers
+Pour ce projet nous avons décidé de laisser tous les droits aux users sauf celui de supprimer des dossiers et/ou fichiers
 
 # 4. Fonctionnalités supplémentaires
 
