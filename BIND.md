@@ -66,6 +66,9 @@ _Nous avons décidés de configurer le DNS en ligne de commande et non avec l'in
      @  	IN	NS	localhost.
 
  
+Ne pas oublier d'appliquer les changements : 
+
+    /etc/init.d/bind9 reload
 
 
 
