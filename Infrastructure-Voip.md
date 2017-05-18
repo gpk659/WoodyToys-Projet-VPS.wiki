@@ -11,3 +11,10 @@ Nous récuperons l'image via cette commande :
         --name asterisk \
         --net=host \
         -d -t dougbtv/asterisk
+
+Les fichiers à modifier sont : 
+
+* users.conf
+* extensions.conf
+* sip.conf
+* iax.conf
