@@ -19,9 +19,9 @@ La commande suivante permet de renter dans le container en mode invite de comman
 # Configuration
 
 Il y a plusieurs manière pour configurer owncloud:
--Directement dans le container
--Dans le volume
--Via l'interface web (solution que nous avons choisie)
+>Directement dans le container
+>Dans le volume
+>Via l'interface web (solution que nous avons choisie)
 
 ### 1. Il faut créer son compte administrateur
 Pour cela il suffit de suivre les instructions affichée à l'écran.
@@ -36,7 +36,7 @@ Nous avons ici créer deux type d'utilisateur les administrateur (admin) et les 
 
 Pour ce projet nous avons décidé de laisser tous les droits aux users sauf celui de supprimer des dossier et/ou fichiers
 
-# 4. Fonctionnalités supplémentaire
+# 4. Fonctionnalités supplémentaires
 
 Nous avons ici prit la décision de rajouter un agenda sur le owncloud. Cet agenda est multiple, il est composé de celui pour les users et celui pour les admins. Bien sûr les admin peuvent également modifier et voir le calendrier users ce qui n'est pas le cas dans l'autres sens! 
 
