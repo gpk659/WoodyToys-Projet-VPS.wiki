@@ -1,16 +1,16 @@
 # Introduction
 
 
-Le service Owcloud est un service de partage de fichier mais à la différence des autres alternatives, le serveur où sont stocké vos fichers est sous votre contrôle.
+Le service owcloud est un service de partage de fichier mais à la différence des autres alternatives, le serveur où sont stocké vos fichers est sous votre contrôle.
 
 
 # Installation
 
-Pour lancer un countainer owncloud sous le port 8080:80 (-p 8080:80) et créer un volume (-v /home/fmdw/owncloud:/var/www/html) , nous avons utilisé la commande suivante: 
+Pour lancer un container owncloud sous le port 8080:80 (-p 8080:80) et créer un volume (-v /home/fmdw/owncloud:/var/www/html) , nous avons utilisé la commande suivante: 
 
     sudo docker run --name=owncloud -d -p 8080:80 -v /home/fmdw/owncloud:/var/www/html owncloud:latest
 
-Il faut bien entendu préciser le port par lequel owncloud sera accéssible et où mettre sont ou ses volumes.
+Il faut bien entendu préciser le port par lequel owncloud sera accessible et où mettre sont ou ses volumes.
 
 La commande suivante permet de renter dans le container en mode invite de commande
 
@@ -30,6 +30,14 @@ Pour cela il suffit de suivre les instructions affichée à l'écran.
 
 ### 3. Créer des utilisateurs (panel utilisateur)
 
-Nous avons ici créer deux type d'utilisateur les administarteur (admin) et les utilisateurs "classique" (users). Ils n'ont bien entendu pas les même permissions et capacitées.
+Nous avons ici créer deux type d'utilisateur les administrateur (admin) et les utilisateurs "classique" (users). Ils n'ont bien entendu pas les même permissions et capacités.
+
+### 4. Gérer le partage des fichiers en fonction des droits de chaque utilisateurs (ou de chaque groupe)
+
+Pour ce projet nous avons décidé de laisser tous les droits aux users sauf celui de supprimer des dossier et/ou fichiers
+
+# 4. Fonctionnalités supplémentaire
+
+Nous avons ici prit la décision de rajouter un agenda sur le owncloud. Cet agenda est multiple, il est composé de celui pour les users et celui pour les admins. Bien sûr les admin peuvent également modifier et voir le calendrier users ce qui n'est pas le cas dans l'autres sens! 
 
 
