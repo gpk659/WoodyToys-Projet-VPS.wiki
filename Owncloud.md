@@ -19,9 +19,9 @@ La commande suivante permet de renter dans le container en mode invite de comman
 # Configuration
 
 Il y a plusieurs manière pour configurer owncloud:
-*Directement dans le container
-*Dans le volume
-*Via l'interface web (solution que nous avons choisie)
+* Directement dans le container
+* Dans le volume
+* Via l'interface web (solution que nous avons choisie)
 
 ### 1. Il faut créer son compte administrateur
 Pour cela il suffit de suivre les instructions affichée à l'écran.
