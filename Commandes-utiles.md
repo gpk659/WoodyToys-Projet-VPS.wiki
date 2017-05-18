@@ -10,7 +10,8 @@
 
 ### Supprimer une image docker
 
-    docker rm 'id'
+    docker rmi 'id'
+    docker rm 'nom de l'image'
 
 ### Entrer dans une image 
 
