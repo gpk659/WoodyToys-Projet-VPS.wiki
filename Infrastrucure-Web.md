@@ -99,8 +99,8 @@ On va ensuite pouvoir ajouter des "options" pour l’utiliser en mode reverse pr
          proxy_pass 	http://*IP SERVEUR WEB*:*PORT SERVEUR WEB*;
          allow   *IP AUTORISÉE*;
          deny 	all;
-   }
-}
+     }
+    }
 
 * **Access_log** et **error_log** définissent le fichier de log pour les accès et les erreurs d'Nginx. 
 * **proxy_set_header** permet de modifier les entêtes. 
