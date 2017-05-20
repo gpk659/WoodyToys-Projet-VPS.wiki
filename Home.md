@@ -12,8 +12,8 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 3
 <br>
 
 ### Schéma logique 
+[Schéma logique](http://imgur.com/a/6SIhU)
 
-![Schéma logiquie](http://hpics.li/f367692)
 <br>
 <br>
 ### Schéma physique
