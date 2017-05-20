@@ -10,11 +10,18 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 <br>
 <br>
 
+***
+
+
 ### Schéma logique 
 ![Schéma logique](http://i.imgur.com/k2Mri4B.png)
 
 <br>
 <br>
+
+***
+
+
 ### Schéma physique
 
 ![Schéma physique](http://i.imgur.com/k3lktrE.png)
