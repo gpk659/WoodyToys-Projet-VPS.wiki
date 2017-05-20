@@ -12,7 +12,7 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 3
 <br>
 
 ### Schéma logique 
-[Schéma logique](http://imgur.com/k2Mri4B)
+[Schéma logique](http://imgur.com/k2Mri4B.png)
 
 <br>
 <br>
