@@ -108,4 +108,21 @@ On va ensuite pouvoir ajouter des "options" pour l’utiliser en mode reverse pr
 * **Location** définit l'adresse spécifiée et le port spécifié du serveur sur lequel se trouve le serveur web. 
 * On peut également définir les adresses Ip qui ont accès ou non au serveur web grâce aux règles **allow** et **deny**.
 
+## Utilisation de htpasswd
+
+Pour assurer une confidentialité totale, rien n'est transmis à aucun serveur, tout reste dans le navigateur.
+
+Pour configurer un user avec un mot de passe, il faut utiliser cette commande : 
+
+    sudo htpasswd /chemin_du_dossier/.htpasswd nom_user
+
+* Placez votre fichier de mots de passe dans un répertoire inaccessible depuis le web sinon vos utilisateurs pourraient le télécharger.
+
+Ensuite il faut adapter la configuration de nginx en conséquence comme ceci : 
+
+    location  /  {
+      auth_basic  "L'accès à ce répertoire est sécurisé";
+      auth_basic_user_file  /chemin/vers/htpasswd;
+    }
+
 
