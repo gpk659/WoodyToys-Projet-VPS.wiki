@@ -23,13 +23,15 @@
 - [x] Le RR NS est OK
 ## Web 
 - [x] Le choix de l’architecture web est justifié et documenté
-- [x] le site www.wtX.ephec-ti.be fournit une page HTML
-- [x] Le site b2B.wtX.ephec-ti.be fournit une page HTML
-- [x] Le serveur b2B.wtX.ephec-ti.be a accès à une base de données
-- [x] Le site intranet.wtX.ephec-ti.be fournit une page HTML
-- [x] Le site intranet.wtX.ephec-ti.be n’est accessible que par les employés 
+- [x] le site www.wtx.ephec-ti.be fournit une page HTML
+- [x] Le site b2B.wtx.ephec-ti.be fournit une page HTML
+- [x] Le serveur b2B.wtx.ephec-ti.be a accès à une base de données
+- [x] Le site intranet.wtx.ephec-ti.be fournit une page HTML
+- [x] Le site intranet.wtx.ephec-ti.be n’est accessible que par les employés 
 - [x] Un reverse proxy est mis en place pour protéger les serveurs
 - [x] D’autres fonctionnalités web intéressantes sont mises en place, ex :  le sécurisation HTTPS
+
+💡 le "x" signifie le numéro du groupe adéquat (ici nous sommes le groupe n°5)
 
 # Documentation
 
