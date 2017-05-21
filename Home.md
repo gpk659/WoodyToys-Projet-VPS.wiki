@@ -20,7 +20,13 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 :white_medium_small_square: **Mission 4** : [VOIP 2](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Voip) <br>
 :white_medium_small_square: **Mission 5** : [Partage de fichiers](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/NextCloud) <br>
 
-Schéma logique 
+***
+
+
+# Infrastucture du réseau Woody Toys
+
+### Schéma logique
+ 
 ![Schéma logique](http://i.imgur.com/k2Mri4B.png)
 
 <br>
