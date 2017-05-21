@@ -29,10 +29,6 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
  
 ![Schéma logique](http://i.imgur.com/k2Mri4B.png)
 
-<br>
-<br>
-
-***
 
 
 ### Schéma physique
