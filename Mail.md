@@ -87,18 +87,24 @@ Même configuration que pour **PostfixAdmin**
   >docker exec -ti postfixadmin setup > Postfixadmin setup hash : [votreHashCode] > Setup done
 
 * 4 - Créer un compte administrateur
-image
+
+![img](http://i.imgur.com/fsFaAet.png)
 
 * 5 - Vous rendre sur la page : 🔗 [https://postfixadmin.votre-domaine.tld/](https://postfixadmin.votre-domaine.tld/)
 
-* 6 - Vous pouvez maintenant créer un nouveau domaine : 
-images
+* 6 - Vous pouvez maintenant créer un nouveau nom de domaine : 
+
+![img](http://i.imgur.com/wa7fjrI.png)
+
 * 7 - Ensuite un utilisateur : 
-images
+
+![img](http://i.imgur.com/41acLbD.png)
+
 * 8 - Ensuite vous pouvez créer un alias : 
 
   💡 Un **alias** est une adresse **e-mail** qui redirige les messages vers votre compte **e-mail** principal
-image
+
+![img](http://i.imgur.com/Zg7845c.png)
 
 * 9 - Dernière étape , création du Fetchmail pour récupérer des emails sur un autre compte
 
@@ -107,6 +113,7 @@ image
     >environment:
     >- ENABLE_FETCHMAIL=true
 
+![img](http://i.imgur.com/s7lITjh.png)
 
 # Rainloop
 
