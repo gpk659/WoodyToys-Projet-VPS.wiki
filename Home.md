@@ -5,16 +5,20 @@ Woody Toys est un projet étudiant réalisé dans le cadre du cours d'administra
 
 Pour arriver à leur fin, les élèves ont pour consigne d'utiliser la plateforme Docker. La liberté est de mise puisque aucune technologie particulière n'est imposée dans les containers pour un résultat voulu.
 
-Cette documentation vise à recenser les divers moyens utilisés par le groupe 5, composé de Pyck Grégory, Gérault Blondeau, Noé Lambin.
+Cette documentation vise à recenser les divers moyens utilisés par le groupe 5, composé de : 
 
-:white_medium_small_square: Mission 1: Web & DNS
-:white_medium_small_square: Mission 2: Mail
-:white_medium_small_square: Mission 3: Voip
-:white_medium_small_square: Mission 4: Voip 2
-:white_medium_small_square: Mission 5: Partage de fichiers
+ * Pyck Grégory
+ * Gérault Blondeau
+ * Noé Lambin.
 
-<br>
-<br>
+***
+
+
+:white_medium_small_square: **Mission 1** : Web & DNS <br>
+:white_medium_small_square: **Mission 2** : Mail <br>
+:white_medium_small_square: **Mission 3** : Voip <br>
+:white_medium_small_square: **Mission 4** : Voip 2 <br>
+:white_medium_small_square: **Mission 5** : Partage de fichiers <br>
 
 ***
 
