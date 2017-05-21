@@ -1,7 +1,7 @@
 # Introduction
 
 
-> Le service owcloud est un service de partage de fichier mais à la différence des autres alternatives, le serveur où sont stocké vos fichers est sous votre contrôle.
+> Le service nextcloud est un service de partage de fichier mais à la différence des autres alternatives, le serveur où sont stocké vos fichers est sous votre contrôle.
 
 
 # Installation
