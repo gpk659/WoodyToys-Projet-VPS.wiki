@@ -4,10 +4,7 @@
 Nous avons travaillé avec l'image suivante : 
 
 :email: > [hardware/mailserver](https://hub.docker.com/r/hardware/mailserver/)
-***
 
-
-> Github [hardware/mailserver](https://github.com/hardware/mailserver)
 
 ### :bulb: L'image de hardware/mailserver tourne avec d'autres images pour permettre un service complet :
 
@@ -119,3 +116,8 @@ Même configuration que pour **PostfixAdmin**
 # Rainloop
 
 Voici un exemple de configuration pour Rainloop (une interface webmail) : [Rainloop](https://github.com/hardware/mailserver/wiki/Rainloop-initial-configuration)
+
+***
+
+
+> Github [hardware/mailserver](https://github.com/hardware/mailserver)
