@@ -32,7 +32,7 @@ Pour ajouter des utilisateurs, il faut ajouter les lignes suivantes au fichier s
     nat=yes
     mailbox=102    ;Remettre le numéro de l'utilisateur
 
-#Ajout de groupes
+# Ajout de groupes
 
 Les contextes sont définis dans le fichier extensions.conf.
 
