@@ -1,10 +1,9 @@
-:email:
 
 # Introduction
 
 Nous avons travaillé avec l'image suivante : 
 
-> [hardware/mailserver](https://hub.docker.com/r/hardware/mailserver/)
+:email: > [hardware/mailserver](https://hub.docker.com/r/hardware/mailserver/)
 ***
 
 
