@@ -7,6 +7,12 @@ Pour arriver à leur fin, les élèves ont pour consigne d'utiliser la plateform
 
 Cette documentation vise à recenser les divers moyens utilisés par le groupe 5, composé de Pyck Grégory, Gérault Blondeau, Noé Lambin.
 
+:white_medium_small_square: Mission 1: Web & DNS
+:white_medium_small_square: Mission 2: Mail
+:white_medium_small_square: Mission 3: Voip
+:white_medium_small_square: Mission 4: Voip 2
+:white_medium_small_square: Mission 5: Partage de fichiers
+
 <br>
 <br>
 
