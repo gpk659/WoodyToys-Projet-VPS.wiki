@@ -1,4 +1,4 @@
-# OBJECTIFS MISSION 1   
+# OBJECTIFS
 ## Github
 - [x] Le groupe a un Github. 
 - [x] Les configs sont sur le Github. 
