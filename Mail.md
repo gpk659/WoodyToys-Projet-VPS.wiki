@@ -101,7 +101,12 @@ images
 image
 
 * 9 - Dernière étape , création du Fetchmail pour récupérer des emails sur un autre compte
-image
+
+  Ne pas oublier de rajouter une ligne dans le **docker-compose** pour activer l'option **FETCHMAIL**
+ 
+    >environment:
+    >- ENABLE_FETCHMAIL=true
+
 
 # Rainloop
 
