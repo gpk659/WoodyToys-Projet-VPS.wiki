@@ -1,24 +1,66 @@
 # Introduction
 
 
-> Le service nextcloud est un service de partage de fichier mais à la différence des autres alternatives, le serveur où sont stocké vos fichers est sous votre contrôle.
+> Nextcloud est une suite de logiciels client-serveur pour créer des services d' hébergement de fichiers et les utiliser.
+ Il est fonctionnellement très similaire à la Dropbox largement utilisée , la différence fonctionnelle principale étant que Nextcloud est gratuit et open-source , ce qui permet à quiconque de l'installer et de l'utiliser sans frais sur un serveur privé . 
+
+> Contrairement aux services propriétaires tels que Dropbox, l'architecture ouverte permet d'ajouter des fonctionnalités supplémentaires au serveur sous la forme d'applications dites.
+
+> Nextcloud est une fourche activement maintenue de ownCloud .
 
 
 # Installation
 
-Pour lancer un container owncloud sous le port 8080:80 (-p 8080:80) et créer un volume (-v /home/fmdw/owncloud:/var/www/html) , nous avons utilisé la commande suivante: 
+Pour plus de facilité, nous avons ajouter nextcloud à notre docker-compose que nous avons utilisé pour le mail.
+On configure un utilisateur et un mot de passe pour la base de donnée ainsi que plusieurs volumes.
 
-    sudo docker run --name=owncloud -d -p 8080:80 -v /home/fmdw/owncloud:/var/www/html owncloud:latest
+    # Nextcloud
+    nextcloud:
+     image: wonderfall/nextcloud:latest
+     links:
+       - mariadb
+    environment:
+      - DB_TYPE=MYSQL
+      - DB_NAME=nextcloud
+      - DB_USER=nextcloudUser
+      - DB_PASSWORD=secret2017
+      - DB_HOST=mariadb
+    volumes:
+      - /mnt/nextcloud/data:/data
+      - /mnt/nextcloud/config:/config
+      - /mnt/nextcloud/apps:/app2
+      - /mnt/nextcloud/themes:/nextcloud/themes
 
-Il faut bien entendu préciser le port par lequel owncloud sera accessible et où mettre sont ou ses volumes.
+Ne pas oublier d'ajouter un nom de domaine pour le nextcloud : 
 
-La commande suivante permet de renter dans le container en mode invite de commande
-
-    sudo docker exec -ti owncloud bash 
+    nextcloud       IN      CNAME   service
 
 # Configuration
 
-Il y a plusieurs manière pour configurer owncloud:
+## Créer un vhost pour le nextcloud
+
+On lance la commande suivante : 
+
+     docker exec -ti nginx ngxproxy
+
+Ensuite on configure les différents parametres : 
+
+    Welcome to ngxproxy utility.
+    We're about to create a new virtual host (AKA server block).
+
+    Name: nextcloud
+    Domain: nextcloud.wt5.ephec-ti.be
+    Webroot (default is /):
+    Container: nextcloud
+    Port (default is 80): 8888
+    HTTPS [y/n]: n
+    Max body size in MB (integer/null): null
+
+    Done! nextcloud.conf has been generated.
+    Reload nginx now? [y/n]: y
+    nginx successfully reloaded.
+
+Il y a plusieurs manière pour configurer nextcloud:
 * Directement dans le container
 * Dans le volume
 * Via l'interface web (solution que nous avons choisie)
@@ -41,6 +83,6 @@ Pour ce projet nous avons décidé de laisser tous les droits aux users sauf cel
 
 # 4. Fonctionnalités supplémentaires
 
-Nous avons ici prit la décision de rajouter un agenda sur le owncloud. Cet agenda est multiple, il est composé de celui pour les users et celui pour les admins. Bien sûr les admin peuvent également modifier et voir le calendrier users ce qui n'est pas le cas dans l'autres sens! 
+Nous avons ici prit la décision de rajouter un agenda sur le nextcloud. Cet agenda est multiple, il est composé de celui pour les users et celui pour les admins. Bien sûr les admins peuvent également modifier et voir le calendrier users ce qui n'est pas le cas dans l'autres sens! 
 
 
