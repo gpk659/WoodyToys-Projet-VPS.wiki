@@ -7,7 +7,7 @@ Ce guide est permet la configuration et la maintenance d'un serveur DNS BIND9 da
 
 # Installation
 
-Pour ce projet, nous avons choisi l'image suivante :  
+Pour cette mission, nous avons choisi l'image suivante :  
 > [sameersbn/bind/](https://hub.docker.com/r/sameersbn/bind/)
 
 Ce dockerfile crée un container DNS Bind9 et met en place une interface web via WebMin facilitant sa configuration.
