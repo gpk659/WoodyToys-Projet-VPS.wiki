@@ -3,6 +3,7 @@
 - [x] L’architecture Web est documentée et justifiée
 - [x] Il existe des adresses mails pour les employés
 - [x] L’adresse contact@wtX.ephec-ti.be existe
+- [x] L'adresse b2b.wt.ephec-ti.be existe et pointe vers 2 adresses emails des personnes concernées
 - [x] Les boîtes mail liées à ces adresses sont consultables depuis le serveur
 - [x] Les boîtes mail liées à ces adresses sont consultables par POP/IMAP depuis l’entreprise
 - [x] Les boîtes mail liées à ces adresses sont consultables par POP/IMAP depuis n’importe où
