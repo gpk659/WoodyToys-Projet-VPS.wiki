@@ -1,6 +1,6 @@
-# Page qui regroupe toutes les commandes utiles concerant docker et linux.
+# Page qui regroupe toutes les commandes utiles concernant docker et linux.
 
-#### Supprimer les containers exited
+#### Supprimer les containers "exited"
 
     sudo docker ps -a | grep Exit | cut -d ' ' -f 1 | xargs sudo docker rm
 
@@ -18,3 +18,31 @@
 ### Entrer dans une image 
 
     docker exec -ti 'nom_image' bash
+
+## Utilisation de git pour uploader les fichiers de configuration
+
+### Toutes les commandes pour git :
+
+Afficher les modifications effectuées sur les fichiers
+    
+    git diff
+
+Affiche l'état
+
+    git status
+
+Cloner un dépôt existant 
+
+    git clone [url]
+
+Placer des nouveaux fichiers
+
+    git add
+
+Valider les modifications
+
+    git commit -m "votre_description"
+
+Envoyer les nouveaux fichiers sur le repos github
+
+    git push 
