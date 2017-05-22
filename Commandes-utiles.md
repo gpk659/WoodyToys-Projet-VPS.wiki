@@ -4,18 +4,18 @@
 
     sudo docker ps -a | grep Exit | cut -d ' ' -f 1 | xargs sudo docker rm
 
-### Stopper un container
+#### Stopper un container
 
     docker stop 'id'
-### Supprimer un container
+#### Supprimer un container
 
     docker rm 'nom de l'image'
 
-### Supprimer une image docker
+#### Supprimer une image docker
 
     docker rmi 'id'
 
-### Entrer dans une image 
+#### Entrer dans une image 
 
     docker exec -ti 'nom_image' bash
 
@@ -23,26 +23,26 @@
 
 ### Toutes les commandes pour git :
 
-Afficher les modifications effectuées sur les fichiers
+#### Afficher les modifications effectuées sur les fichiers
     
     git diff
 
-Affiche l'état
+#### Affiche l'état
 
     git status
 
-Cloner un dépôt existant 
+#### Cloner un dépôt existant 
 
     git clone [url]
 
-Placer des nouveaux fichiers
+#### Placer des nouveaux fichiers
 
     git add
 
-Valider les modifications
+#### Valider les modifications
 
     git commit -m "votre_description"
 
-Envoyer les nouveaux fichiers sur le repos github
+#### Envoyer les nouveaux fichiers sur le repos github
 
     git push 
