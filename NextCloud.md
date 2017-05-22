@@ -8,11 +8,23 @@
 
 > Nextcloud est une fourche activement maintenue de ownCloud .
 
+> L’avantage pour les entreprises étant qu’elles peuvent garder un œil sur leurs données.
+
 
 # Installation
 
-Pour plus de facilité, nous avons ajouter nextcloud à notre docker-compose que nous avons utilisé pour le mail.
+Nous avons utilisé l'image suivante : 
+> [wonderfall/nextcloud](https://hub.docker.com/r/wonderfall/nextcloud/)
+
+ Pour plus de facilité, nous avons ajouté nextcloud à notre [docker-compose](https://github.com/gpk659/Projet-VPS-EPHEC/blob/master/configuration/mail/docker-compose.yml) que nous avons utilisé pour le mail.
+ 
 On configure un utilisateur et un mot de passe pour la base de donnée ainsi que plusieurs volumes.
+
+On utilise la base de donnée utilisée pour le mail. Ici c'est mariadb.
+
+On utilise aussi le serveur web nginx installé avec le mail.
+
+
 
     # Nextcloud
     nextcloud:
@@ -60,7 +72,7 @@ Ensuite on configure les différents parametres :
     Reload nginx now? [y/n]: y
     nginx successfully reloaded.
 
-Il y a plusieurs manière pour configurer nextcloud:
+Il y a plusieurs manières pour configurer nextcloud:
 * Directement dans le container
 * Dans le volume
 * Via l'interface web (solution que nous avons choisie)
@@ -85,4 +97,26 @@ Pour ce projet nous avons décidé de laisser tous les droits aux users sauf cel
 
 Nous avons ici prit la décision de rajouter un agenda sur le nextcloud. Cet agenda est multiple, il est composé de celui pour les users et celui pour les admins. Bien sûr les admins peuvent également modifier et voir le calendrier users ce qui n'est pas le cas dans l'autres sens! 
 
+# 5. Système de backup
+Pour sauvegarder une installation Nextcloud, il faut quatre choses principales:
 
+:one: Le dossier de configuration <br>
+:two: Le dossier de données <br>
+:three: La base de données <br>
+:four: Le dossier thématique <br>
+
+## Dossiers de sauvegarde
+
+:information_source: [Backup](https://docs.nextcloud.com/server/9/admin_manual/maintenance/backup.html#backup-folders)
+
+Il suffit de copier vos dossiers de configuration, de données et de thème (ou même votre dossier d'installation et de données Nextcloud complet) dans un endroit situé en dehors de votre environnement Nextcloud. Vous pouvez utiliser cette commande:
+
+     Rsync -Aax nextcloud / nextcloud-dirbkp_`date + "% Y% m% d" `/
+
+## Base de données de sauvegarde
+
+### MySQL / MariaDB
+
+MySQL ou MariaDB, qui est un remplacement MySQL, est le moteur de base de données recommandé. Pour sauvegarder MySQL / MariaDB:
+
+     Mysqldump --single-transaction -h [serveur] -u [nom d'utilisateur] -p [mot de passe] [db_name]> nextcloud-sqlbkp_`date + "% Y% m% d" `.bak
