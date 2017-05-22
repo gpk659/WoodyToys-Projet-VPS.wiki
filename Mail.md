@@ -56,7 +56,8 @@ Nous avons travaillé avec l'image suivante :
 Il nous faut nous ajouter des VirtualHosts sécurisé pour avoir accès aux pages de gestions WEB de PostfixAdmin et Rainloop.. Et bien évidemment activer le ssl pour pouvoir avoir des pages web sécurisées.
 
 ## PostfixAdmin
-Exécuter la commande suivante pour commencer la configuration : 
+Exécuter la commande suivante pour commencer la configuration :
+ 
     docker exec -ti nginx ngxproxy
 
 ⚠️  Suivre les différentes étapes et à adapter selon votre configuration 
