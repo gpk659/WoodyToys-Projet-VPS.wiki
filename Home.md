@@ -23,7 +23,7 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 ***
 
 
-# Infrastucture du réseau Woody Toys
+# Infrastucture du réseau de Woody Toys
 
 ### Schéma logique
  
