@@ -125,7 +125,7 @@ MySQL ou MariaDB, qui est un remplacement MySQL, est le moteur de base de donné
 
 # Ajout d'un lecteur réseau sur Windows
 
-Il vous faut recuper le lien WebDav qui se trouve sur votre interface web de nextcloud.
+Il vous faut récupérer le lien WebDav qui se trouve sur votre interface web de nextcloud. Vous cliquer sur Paramètres en bas à gauche et vous pouvez récupérer le lien.
 
 ![nextcloud](http://i.imgur.com/9JkY2Cp.png)
 
