@@ -121,3 +121,12 @@ Il suffit de copier vos dossiers de configuration, de données et de thème (ou 
 MySQL ou MariaDB, qui est un remplacement MySQL, est le moteur de base de données recommandé. Pour sauvegarder MySQL / MariaDB:
 
      Mysqldump --single-transaction -h [serveur] -u [nom d'utilisateur] -p [mot de passe] [db_name]> nextcloud-sqlbkp_`date + "% Y% m% d" `.bak
+
+
+# Ajout d'un lecteur réseau sur Windows
+
+Il vous faut recuper le lien WebDav qui se trouve sur votre interface web de nextcloud.
+
+![nextcloud](http://i.imgur.com/9JkY2Cp.png)
+
+Ensuite vous aller dans votre explorer, vous faites un clic-droit pour ajouter un lecteur reseau. Et pour terminer vous copier le lien webdav.
