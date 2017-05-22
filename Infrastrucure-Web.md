@@ -67,9 +67,14 @@ Ainsi qu'une redirection quand nous essayons d’accéder au site via son adress
 - Nous avons utilisé [Letsencrypt](https://letsencrypt.org/) pour utiliser des certificats gratuits
 
  * Installation de letsencrypt pour obtenir des certificats : `sudo apt-get install letsencrypt`
- * Monter un volume qui contiendra les certificats pour nginx : `-v /etc/letsencrypt:/etc/letsencrypt`
+ * Monter un volume qui contiendra les certificats pour nginx : 
+ `-v /etc/letsencrypt:/etc/letsencrypt`
+ 
  * Stopper le container nginx : `docker stop moncontainernginx`
- * Récupérer les certificats avec le serveur dédié de letsencrypt : `sudo letsencrypt certonly --standalone --email mail@mail.com -d www.wt5.ephec-ti.be -d b2b.wt5.ephec-ti.be -d intranet.wt5.ephec-ti.be`
+ * Récupérer les certificats avec le serveur dédié de letsencrypt : 
+ `sudo letsencrypt certonly --standalone --email mail@mail.com -d www.wt5.ephec-ti.be -d b2b.wt5.ephec-ti.be -d 
+ intranet.wt5.ephec-ti.be`
+ 
  * Compléter la config nginx
  
 # Reverse Proxy
