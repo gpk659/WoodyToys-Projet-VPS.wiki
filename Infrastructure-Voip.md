@@ -1,16 +1,52 @@
 # Installation
 
-Pour l'installation d'un service VoIP, nous nous sommes tournés vers Asterisk.
+⚠️ Installation de fail2ban pour proteger son vps des attaques !
+
+    apt-get update
+    apt-get install fail2ban
+
+Pour plus de facilité nous avons montés les logs asterisks dans un volume.
+Ensuite on crée une règle dans fail2ban et on crée un fichier asterisk.conf dans le dossier /etc/fail2ban/actions.d
+
+    [Definition]
+ 
+    actionstart =
+ 
+    actionstop =
+ 
+    actioncheck = iptables -n -L FORWARD | grep -q 'DOCKER[ \t]'
+ 
+    actionban = iptables -I DOCKER 1 -s <ip> -j DROP
+ 
+    actionunban = iptables -D DOCKER -s <ip> -j DROP
+
+
+Ensuite dans le dossier jail.d un autre fichier asterisk.conf
+
+    [asterisk-docker]
+    enabled  = true
+    filter   = asterisk
+    action   = docker-action[name=asterisk, protocol=all]
+    logpath  = /var/log/asterisk/access.log 
+    maxretry = 5
+    bantime = 600
+
+Pour l'installation d'un service VoIP, nous nous sommes tournés vers [Asterisk](https://hub.docker.com/r/dougbtv/asterisk/).
 
 Nous récuperons l'image via cette commande : 
 
     docker pull dougbtv/asterisk
 
 # Run the main asterisk container.
-    docker run \
-        --name asterisk \
-        --net=host \
-        -d -t dougbtv/asterisk
+
+    sudo docker run \
+      --name asterisk \
+      --net=host \
+      -v /mnt/docker/asterisk/sounds:/var/lib/asterisk/sounds/en/ \
+      -v /mnt/docker/asterisk/:/etc/asterisk \
+      -v /var/log/asterisk:/var/log/asterisk/ \
+      -d -t dougbtv/asterisk14
+	
 
 Les fichiers à modifier sont : 
 
