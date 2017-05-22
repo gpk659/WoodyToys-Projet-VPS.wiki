@@ -7,6 +7,8 @@
 ### Stopper un container
 
     docker stop 'id'
+### Supprimer un container
+
     docker rm 'nom de l'image'
 
 ### Supprimer une image docker
