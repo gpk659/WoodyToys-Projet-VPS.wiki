@@ -129,4 +129,6 @@ Il vous faut récupérer le lien WebDav qui se trouve sur votre interface web de
 
 ![nextcloud](http://i.imgur.com/9JkY2Cp.png)
 
-Ensuite vous aller dans votre explorer, vous faites un clic-droit pour ajouter un lecteur reseau. Et pour terminer vous copier le lien webdav.
+Ensuite vous aller dans votre explorer, vous faites un clic-droit pour ajouter un lecteur réseau. Et pour terminer vous copier le lien webdav.
+
+:bulb: Voici un [lien](https://www.it-connect.fr/connexion-en-webdav-a-owncloud-sous-windows/) si vous avez des difficultés à créer un lecteur réseau.
