@@ -21,7 +21,7 @@
     docker exec -ti 'nom_image' bash
 
 ## Utilisation de git pour uploader les fichiers de configuration
-[:infomation_source:](https://delicious-insights.com/fr/articles/30-options-git-qui-gagnent-a-etre-connues/)
+[:information_source:](https://delicious-insights.com/fr/articles/30-options-git-qui-gagnent-a-etre-connues/)
 ### Toutes les commandes pour git :
 
 #### Afficher les modifications effectuées sur les fichiers
