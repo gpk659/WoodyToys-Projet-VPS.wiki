@@ -15,10 +15,10 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 
 
 :white_medium_small_square: **Mission 1** : [WEB & DNS](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Mission-1---Web-&-DNS) <br>
-:white_medium_small_square: **Mission 2** : [Mail](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Mail) <br>
+:white_medium_small_square: **Mission 2** : [Mail](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Mail) <br>
 :white_medium_small_square: **Mission 3** : [VOIP](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Voip)<br>
 :white_medium_small_square: **Mission 4** : [VOIP 2](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Voip) <br>
-:white_medium_small_square: **Mission 5** : [Partage de fichiers](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/NextCloud) <br>
+:white_medium_small_square: **Mission 5** : [Partage de fichiers](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Partage-de-fichiers) <br>
 
 ***
 
