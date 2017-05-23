@@ -1,3 +1,24 @@
+# Objectifs :  
+
+- [x] L'entreprise doit être accessible en Voip depuis internet => afin que les clients puissent les contacter.
+- [x] Un appel vers le numéro du directeur aboutit sur le poste de la secrétaire 
+qui peut le rediriger vers le poste du directeur.
+- [x] Le directeur et la secrétaire peuvent appeler tout le monde.
+- [x] Les employés disposent de softphones sur leurs ordinateurs, à l'exception des ouvriers qui ont un poste de téléphonie à leur disposition.
+- [x] Les employés doivent pouvoir communiquer entre eux (intérieur et extérieur de l'entreprise).
+- [ ] Les employés doivent disposer d'une boite vocale.
+
+## Statuts et fonctions des employés 
+
+| Service     |     Description            |
+|-------------|:--------------------------:|
+| Direction   | Un numéro qui peut joindre l'intérieur et l'extérieur. **Ne peut peut être appeler directement**. Les appels sont retransmis à le **secrétaire**, qui elle peut appeler la **direction**. |
+| Secretaire  | Elle dispose d’un PC sur lequel se trouve un soft-phone, lui permettant de contacter **n’importe quel service**. |
+| Service Comptable   | Réparti dans deux bureaux, il dispose d’un numéro unique permettant de joindre le **premier comptable** disponible, ainsi que d’un numéro spécifique par bureau. Les comptables peuvent joindre l’`extérieur` et tout le monde en `interne` à l’exception de la  **direction**. |
+| Commerciaux | Réunis dans un même bureau, ils peuvent joindre l’`extérieur` et tout le monde en `interne` à l’exception de la **direction**. Ils disposent également de smartphones avec lesquels ils peuvent téléphoner en déplacement. |
+| Ouvriers   | Ils disposent d’un poste de téléphonie IP dans leur atelier pour joindre les autres départements `internes`.
+
+
 # Installation
 
 ⚠️ Installation de fail2ban pour proteger son vps des attaques !
@@ -31,7 +52,7 @@ Ensuite dans le dossier jail.d un autre fichier asterisk.conf
     maxretry = 5
     bantime = 600
 
-Pour l'installation d'un service VoIP, nous nous sommes tournés vers [Asterisk](https://hub.docker.com/r/dougbtv/asterisk/).
+### Pour l'installation d'un service VoIP, nous nous sommes tournés vers [Asterisk](https://hub.docker.com/r/dougbtv/asterisk/).
 
 Nous récuperons l'image via cette commande : 
 
@@ -57,7 +78,7 @@ Les fichiers à modifier sont :
 
 # Ajout d'utilisateurs
 
-Pour ajouter des utilisateurs, il faut ajouter les lignes suivantes au fichier sip.conf.
+Pour ajouter des utilisateurs, voici un exemple pour créer des utilisateurs dans le fichier `users.conf`
 
     [102]  ;Numéro de l'utilisateur
     secret=azerty   ;Mot de passe de l'utilisateur
@@ -70,7 +91,7 @@ Pour ajouter des utilisateurs, il faut ajouter les lignes suivantes au fichier s
 
 # Ajout de groupes
 
-Les contextes sont définis dans le fichier extensions.conf.
+Les contextes sont définis dans le fichier `extensions.conf`.
 
 Les contextes sont définis entre [ et ]. Pensez à toujours inclure au moins le contexte default.
 
