@@ -15,7 +15,7 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 
 ### Table des matières : 
 
-:white_medium_small_square: **Mission 0** : Introduction aux outils : Dockers, VPS, SSH
+:white_medium_small_square: **Mission 0** : Introduction aux outils : Dockers, VPS, SSH <br>
 :white_medium_small_square: **Mission 1** : [WEB & DNS](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/1.-Mission-1-:--Web-&-DNS) <br>
 :white_medium_small_square: **Mission 2** : [Mail](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/2.-Infrastructure-Mail) <br>
 :white_medium_small_square: **Mission 3** : [VOIP](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/3.-Infrastructure-Voip)<br>
