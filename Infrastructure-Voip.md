@@ -80,14 +80,19 @@ Les fichiers à modifier sont :
 
 Pour ajouter des utilisateurs, voici un exemple pour créer des utilisateurs dans le fichier `users.conf`
 
-    [102]  ;Numéro de l'utilisateur
-    secret=azerty   ;Mot de passe de l'utilisateur
-    callerid="102 Test"     ;Nom de l'utilisateur, tel que vu par les autres utilisateurs
-    context=default ;Groupe de l'utilisateur (voir plus bas)
-    type=friend     ;L'utilisateur peut appeler et être appelé
-    host=dynamic
-    nat=yes
-    mailbox=102    ;Remettre le numéro de l'utilisateur
+    [commun](!)             ; Nom du template (ici commun)
+    type=friend             ; Type d'objet SIP (friend = utilisateur)
+    host=dynamic            ; On peut se connecter à ce compte SIP à partir de n'importe quelle adresse IP
+    dtmfmode=rfc2833        ; Mode du DTMF Lien https://fr.wikipedia.org/wiki/Code_DTMF
+    disallow=all            ; Désactiver tous les codecs
+    allow=ulaw              ;Activer les codecs ulaw
+    contect=work            ;Contexte (exploité par le fichier extensions.conf)
+
+    ; Nouveau user
+    [6001](commun)          ; Numéro sip et template utilisé
+    fullname = Walter White ; Nom complet de l'utilisateur (ce qui s'affichera sur le téléphone)
+    username = wwhite       ; Nom de l'utilisateur
+    secret=secret           ; Mot de passe
 
 # Ajout de groupes
 
