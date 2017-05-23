@@ -35,6 +35,10 @@
 
     git clone [url]
 
+#### Synchroniser le modifications
+
+    git pull
+
 #### Placer des nouveaux fichiers
 
     git add
