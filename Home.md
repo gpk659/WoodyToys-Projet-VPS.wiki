@@ -14,11 +14,11 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 ***
 
 
-:white_medium_small_square: **Mission 1** : [WEB & DNS](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Mission-1---Web-&-DNS) <br>
-:white_medium_small_square: **Mission 2** : [Mail](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Mail) <br>
-:white_medium_small_square: **Mission 3** : [VOIP](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Voip)<br>
-:white_medium_small_square: **Mission 4** : [VOIP Dial Plan](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Voip-Dial-Plan) <br>
-:white_medium_small_square: **Mission 5** : [Partage de fichiers](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/Infrastructure-Partage-de-fichiers) <br>
+:white_medium_small_square: **Mission 1** : [WEB & DNS](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/1.-Mission-1-:--Web-&-DNS) <br>
+:white_medium_small_square: **Mission 2** : [Mail](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/2.-Infrastructure-Mail) <br>
+:white_medium_small_square: **Mission 3** : [VOIP](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/3.-Infrastructure-Voip)<br>
+:white_medium_small_square: **Mission 4** : [VOIP Dial Plan](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/4.-Infrastructure-Voip-Dial-Plan) <br>
+:white_medium_small_square: **Mission 5** : [Partage de fichiers](https://github.com/gpk659/Projet-VPS-EPHEC/wiki/5.-Infrastructure-Partage-de-fichiers) <br>
 
 ***
 
