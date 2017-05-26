@@ -35,5 +35,5 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 
 ### Schéma physique
 
-![Schéma physique](http://i.imgur.com/k2RDA4L.png)
+![Schéma physique](http://i.imgur.com/kZBwhQ4.png)
 
