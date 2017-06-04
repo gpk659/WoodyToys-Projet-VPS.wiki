@@ -29,7 +29,7 @@ Cette documentation vise à recenser les divers moyens utilisés par le groupe 5
 
 ### Schéma logique
  
-![Schéma logique](http://i.imgur.com/k2Mri4B.png)
+![Schéma logique](http://i.imgur.com/HgczHBv.png)
 
 
 
