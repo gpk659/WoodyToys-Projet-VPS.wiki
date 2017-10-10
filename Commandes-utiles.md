@@ -51,3 +51,10 @@
 #### Envoyer les nouveaux fichiers sur le repos github
 
     git push 
+
+
+### Installer nano
+
+    apt-get upgrade
+    apt-get install nano
+    export TERM=xterm
